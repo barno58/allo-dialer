@@ -1,0 +1,64 @@
+<resources>
+    <!-- معلومات التطبيق -->
+    <string name="app_name">آلو</string>
+    <string name="app_description">تطبيق اتصالات حديث</string>
+
+    <!-- مشترك -->
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="search">بحث</string>
+    <string name="loading">جاري التحميل…</string>
+    <string name="error">خطأ</string>
+    <string name="retry">إعادة المحاولة</string>
+
+    <!-- التنقل -->
+    <string name="keypad_title">لوحة المفاتيح</string>
+    <string name="recents_title">المكالمات الأخيرة</string>
+    <string name="contacts_title">جهات الاتصال</string>
+    <string name="settings_title">الإعدادات</string>
+
+    <!-- شاشة المكالمة -->
+    <string name="incoming_call">مكالمة واردة</string>
+    <string name="outgoing_call">مكالمة صادرة</string>
+    <string name="call_ended">انتهت المكالمة</string>
+    <string name="answer">إجابة</string>
+    <string name="decline">رفض</string>
+    <string name="end_call">إنهاء المكالمة</string>
+    <string name="call_duration">المدة: %s</string>
+
+    <!-- جهات الاتصال -->
+    <string name="add_contact">إضافة جهة اتصال</string>
+    <string name="contact_name">الاسم</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="notes">ملاحظات</string>
+    <string name="no_contacts">لا توجد جهات اتصال</string>
+    <string name="favorite">مفضلة</string>
+    <string name="block">حظر</string>
+    <string name="unblock">إلغاء الحظر</string>
+
+    <!-- الإعدادات -->
+    <string name="theme_settings">المظهر</string>
+    <string name="language_settings">اللغة</string>
+    <string name="notification_settings">الإشعارات</string>
+    <string name="light_theme">فاتح</string>
+    <string name="dark_theme">غامق</string>
+    <string name="system_theme">النظام</string>
+    <string name="enable_notifications">تفعيل الإشعارات</string>
+    <string name="enable_vibration">تفعيل الاهتزاز</string>
+    <string name="select_ringtone">اختر نغمة الرنين</string>
+
+    <!-- الأذونات -->
+    <string name="permission_required">الإذن مطلوب</string>
+    <string name="call_permission_message">يحتاج آلو إلى أذونات الهاتف لإجراء واستقبال المكالمات</string>
+    <string name="contacts_permission_message">يحتاج آلو إلى إذن جهات الاتصال لإدارة جهات اتصالك</string>
+
+    <!-- الأخطاء -->
+    <string name="error_invalid_number">رقم هاتف غير صالح</string>
+    <string name="error_contact_exists">جهة الاتصال موجودة بالفعل</string>
+    <string name="error_save_failed">فشل حفظ التغييرات</string>
+
+</resources>
