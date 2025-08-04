@@ -157,7 +157,12 @@ The app needs the following permissions for full functionality:
     - `INTERNET`
     - `ACCESS_NETWORK_STATE`
 
----
+--
+
+## note
+
+I am not a programmer or an app developer, and I have relied on artificial intelligence in an attempt to create a dialer application that displays the caller's photo as a full-screen background for outgoing, ongoing, and incoming calls. However, I was not able to complete it, and it is still full of errors and missing features.
+So please, if anyone can finish the application, improve it, and keep the feature of showing the caller’s photo as a full-screen background for all calls without adding advertisements to the app, I would be very grateful. Thank you.
 
 ## ⚙️ Build & Run
 
